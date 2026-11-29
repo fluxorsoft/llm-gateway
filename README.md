@@ -1,5 +1,13 @@
 # A central LLM gateway on Google Cloud, with LiteLLM
 
+> **Development has moved to [OneDoorAI](https://github.com/fluxorsoft/onedoorai).** The same code continues there under
+> its new name, and new releases of the [`onedoorai`](https://pypi.org/project/onedoorai/) package come from that
+> repository.
+>
+> You can keep using this repository. The code, the 1.1.0 release and its images (`ghcr.io/fluxorsoft/llm-gateway/...`)
+> stay here unchanged, deployments made from it keep working, and it matches the book *One Door to AI*. For new
+> features and fixes, use [OneDoorAI](https://github.com/fluxorsoft/onedoorai).
+
 One private REST address that every team in an organisation uses to call language models. A central team decides, per
 team, which Google Cloud project pays, which models and locations are allowed, what it may spend, and what happens when
 a location is down. Terraform builds it, GitHub Actions delivers it, and checks prove it after every deploy.
